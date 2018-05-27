@@ -34,7 +34,6 @@ The Attribute model represents specific attributes of an Object. The Attribute m
 * `object`   (Object, required) — The owning Object of the Attribute instance
 * `name`     (string, required)
 * `type`     (enum, required) — Represents the data type of the attribute (string, int, boolean, etc.)
-* `default`  (type) — The default value of the attribute when creating a new instance of the Object. Has the type specified by `type`
 * `required` (boolean, required) — Whether or not the attribute is required when creating a new instance of the Object
 
 
