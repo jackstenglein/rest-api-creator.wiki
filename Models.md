@@ -13,6 +13,7 @@ The Project model represents a REST API that an end user might create. The Proje
 
 * `name`  (string, required)
 * `owner` (User, required)
+* `language` (enum, required) — The language the REST API is written in.
 * `objects` ([Object], required) — A one-to-many relationship with the Object model. A Project can have many Objects, while an Object can have only one Project.
 * `routes` ([Route], required) — A one-to-many relationship with the Route model. A Project can have many Routes, while a Route can have only one Project.
 
