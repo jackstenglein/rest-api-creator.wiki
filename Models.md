@@ -22,7 +22,8 @@ The Project model represents a REST API that an end user might create. The Proje
 
 The Object model represents a model that would be acted on by the end user's REST API. The Object model has the following attributes:
 
-* `name` (string, required)
+* `project`    (Project, required) — The owning Project of the Object instance
+* `name`       (string, required)
 * `attributes` ([Attribute], required) — A one-to-many relationship with the Attribute model. An Object can have many Attributes, while an Attribute can have only one Object.
 
 
